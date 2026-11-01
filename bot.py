@@ -1,5 +1,3 @@
-Here is the complete, fully fixed code with the syntax error on line 407 resolved (the missing comma and incorrect parenthesis were fixed for "Family First FCU"):
-```python
 import os
 import sys
 import subprocess
