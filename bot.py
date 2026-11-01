@@ -1,3 +1,5 @@
+Here is the complete, fully fixed code with the syntax error on line 407 resolved (the missing comma and incorrect parenthesis were fixed for "Family First FCU"):
+```python
 import os
 import sys
 import subprocess
@@ -396,7 +398,7 @@ COUNTRY_BANKS = {
         ("First Direct", "first_direct"), ("Chase UK", "chase_uk"), ("Kroo", "kroo"),
         ("Revolut", "revolut"), ("Wise", "wise"), ("BBVA", "bbva"), ("Zopa Bank Ltd.", "zopa_bank_ltd")
     ],
-     "usa": [
+    "usa": [
         ("JPMorgan Chase", "jpmorgan_chase"), ("Bank of America", "bank_of_america"),
         ("Wells Fargo", "wells_fargo"), ("Citibank", "citibank"), ("U.S. Bank", "us_bank"),
         ("PNC Bank", "pnc_bank"), ("Truist Bank", "truist_bank"), ("Capital One", "capital_one"),
@@ -404,7 +406,7 @@ COUNTRY_BANKS = {
         ("Fifth Third Bank", "fifth_third_bank"), ("KeyBank", "keybank"), ("Huntington Bank", "huntington_bank"),
         ("Regions Bank", "regions_bank"), ("M&T Bank", "mt_bank"), ("Ally Bank", "ally_bank"),
         ("Discover Bank", "discover_bank"), ("Navy Federal Credit Union", "navy_federal_credit_union"),
-        ("Goldman Sachs Bank USA", "goldman_sachs_bank_usa") "Family First FCU")
+        ("Goldman Sachs Bank USA", "goldman_sachs_bank_usa"), ("Family First FCU", "family_first_fcu")
     ],
     "australia": [
         ("Commonwealth Bank", "commonwealth_bank"), ("Westpac Bank", "westpac_bank"), ("ANZ Bank", "anz_bank"),
@@ -1213,5 +1215,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+
 
 
