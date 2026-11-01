@@ -404,7 +404,7 @@ COUNTRY_BANKS = {
         ("Fifth Third Bank", "fifth_third_bank"), ("KeyBank", "keybank"), ("Huntington Bank", "huntington_bank"),
         ("Regions Bank", "regions_bank"), ("M&T Bank", "mt_bank"), ("Ally Bank", "ally_bank"),
         ("Discover Bank", "discover_bank"), ("Navy Federal Credit Union", "navy_federal_credit_union"),
-        ("Goldman Sachs Bank USA", "goldman_sachs_bank_usa")
+        ("Goldman Sachs Bank USA", "goldman_sachs_bank_usa") "Family First FCU")
     ],
     "australia": [
         ("Commonwealth Bank", "commonwealth_bank"), ("Westpac Bank", "westpac_bank"), ("ANZ Bank", "anz_bank"),
