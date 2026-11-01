@@ -396,7 +396,7 @@ COUNTRY_BANKS = {
         ("First Direct", "first_direct"), ("Chase UK", "chase_uk"), ("Kroo", "kroo"),
         ("Revolut", "revolut"), ("Wise", "wise"), ("BBVA", "bbva"), ("Zopa Bank Ltd.", "zopa_bank_ltd")
     ],
-    "usa": [
+     "usa": [
         ("JPMorgan Chase", "jpmorgan_chase"), ("Bank of America", "bank_of_america"),
         ("Wells Fargo", "wells_fargo"), ("Citibank", "citibank"), ("U.S. Bank", "us_bank"),
         ("PNC Bank", "pnc_bank"), ("Truist Bank", "truist_bank"), ("Capital One", "capital_one"),
