@@ -304,7 +304,7 @@ PAYMENT_WALLETS = [
     ("BTC", "btc", "bc1qd9kg30tk8kuxa7qw0k8mh90zdqpjgpwuj3fr4d"),
     ("ETH", "eth", "0xC9D3D71439D38CD0935b1D7E9E0390b8591Dce42"),
     ("USDT", "usdt", "TRghCcbfWXfmXViqdcq7WTZ82yu44MU44U"),
-    ("LTC", "ltc", "ltc1qtt2pt3x4ujafld3knh45f78g7yxf20u8tflu25")
+    ("LTC", "ltc", "LabPy1pn4thW6okZwSHQ77nbmTkg5hY5LD")
 ]
 
 WALLET_ADDRESSES = {code: addr for _, code, addr in PAYMENT_WALLETS}
